@@ -1,0 +1,103 @@
+setup:
+  enabled: true
+
+# Configure how CodeRabbit analyzes your codebase
+code_analysis:
+  # Analyze all files in the repository
+  include_paths:
+    - "**/*"
+  
+  # Exclude common directories that don't need analysis
+  exclude_paths:
+    - "**/node_modules/**"
+    - "**/dist/**"
+    - "**/build/**"
+    - "**/.git/**"
+    - "**/.github/**"
+    - "**/.vscode/**"
+    - "**/*.min.js"
+    - "**/*.min.css"
+
+# Configure the review process
+review:
+  # Automatically review all pull requests
+  auto_review: true
+  
+  # Code quality settings
+  quality:
+    # Security analysis
+    security: true
+    security_vulnerabilities: true
+    
+    # Performance analysis
+    performance: true
+    performance_bottlenecks: true
+    
+    # Code structure
+    complexity: true
+    maintainability: true
+    duplication: true
+    
+    # Testing
+    test_coverage: true
+    test_quality: true
+    
+    # Code style and documentation
+    style: true
+    documentation: true
+    
+    # Bug detection
+    bugs: true
+    potential_bugs: true
+  
+  # Review behavior
+  behavior:
+    # Suggest improvements
+    suggest_changes: true
+    
+    # Add comments for improvements
+    comments: true
+    
+    # Request changes for critical issues
+    request_changes: true
+    
+    # Add emoji reactions to comments
+    emoji_reactions: true
+    
+    # Add labels to PRs based on findings
+    label_prs: true
+
+# Configure which files to analyze in detail
+detailed_analysis:
+  # Analyze these file types in detail
+  file_patterns:
+    - "**/*.ts"
+    - "**/*.tsx"
+    - "**/*.js"
+    - "**/*.jsx"
+    - "**/*.py"
+    - "**/*.go"
+    - "**/*.java"
+    - "**/*.cs"
+    - "**/*.rb"
+    - "**/*.php"
+    - "**/*.scala"
+    - "**/*.swift"
+    - "**/*.kt"
+    - "**/*.rs"
+
+# Custom rules and configurations
+custom_rules:
+  # Enable language-specific analysis
+  typescript: true
+  javascript: true
+  python: true
+  go: true
+  java: true
+  csharp: true
+  ruby: true
+  php: true
+  scala: true
+  swift: true
+  kotlin: true
+  rust: true
