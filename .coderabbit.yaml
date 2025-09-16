@@ -1,0 +1,20 @@
+setup:
+  enabled: true
+
+review:
+  auto_review: true
+  suggest_changes: true
+  comments: true
+  request_changes: true
+  security: true
+  performance: true
+  test_coverage: true
+  style: true
+  documentation: true
+  bugs: true
+  security_vulnerabilities: true
+  performance_bottlenecks: true
+  duplication: true
+  complexity: true
+  maintainability: true
+  test_quality: true
